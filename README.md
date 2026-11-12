@@ -44,13 +44,8 @@ the build targets jxn.hu at the root.
 - `404` — the only red on the site.
 - Press `~` anywhere.
 
-## Owner notes
+## Editing
 
-- Content is sourced verbatim from `docs/jxn-000-site-asset.md`. Edit there
-  (and in `src/i18n/`) — never invent copy in markup.
-- Fill the placeholders in `src/config.ts` (email, current game, current
-  album, now-date). The site renders honest placeholders while they're null.
-- Design direction and reference extraction: `docs/art-direction.md`.
-  Page map, feature spec, easter-egg registry: `docs/design.md`.
-- The portrait ships as a labeled placeholder until the original photo lands
-  in the repo.
+- All copy lives in `src/i18n/en.ts` and `src/i18n/hu.ts` — never in markup.
+- Personal details (email, current game and album, the "now" date) are in `src/config.ts`; the site renders
+  placeholders while they are empty.

@@ -1,9 +1,7 @@
 import type { Dict } from "./types";
 
 /**
- * SIDE A — English (canonical).
- * Copy was verbatim from docs/jxn-000-site-asset.md, PART 2 (v1); the owner asked for a refresh on 2026-11-12
- * (less corny, up to date) and THIS file is the copy's source of truth since.
+ * SIDE A — English (canonical). This file is the source of truth for the copy.
  */
 export const en: Dict = {
   meta: {

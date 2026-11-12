@@ -3,8 +3,7 @@ name: deploy
 # JXN-000 ships itself. Push to the default branch → a static build for
 # https://jxn.hu (served from root); `publish` force-pushes its dist/ as a single
 # commit to the `deploy` branch, which the self-hosted server pulls every
-# 10 minutes and swaps in atomically. (GitHub Pages served a copy until jxn.hu
-# went public on 2026-10-08.)
+# 10 minutes and swaps in atomically.
 
 on:
   push:
