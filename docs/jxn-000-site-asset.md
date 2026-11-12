@@ -52,6 +52,9 @@ Two layers. **Techwear is the garment; hip-hop is the lining.** The hip-hop infl
 
 # PART 2 — CONTENT (ENGLISH · SIDE A)
 
+> **v1.** Refreshed 2026-11-12 at the owner's request (less corny, up to date, the newly public repos added): the live copy
+> now lives in `src/i18n/en.ts` and `src/i18n/hu.ts`, which are its source of truth. PARTS 2–3 below are the original text.
+
 ## 01 — INTRO (hero)
 
 **Norbert Oláh**

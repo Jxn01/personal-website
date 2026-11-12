@@ -13,7 +13,7 @@ export const config = {
   /** Footer easter egg: `now spinning:` line. null → line hidden. */
   currentAlbum: "To Pimp a Butterfly" as string | null,
   /** 09 — NOW: last-updated date, e.g. "2026-06". null → visible placeholder. */
-  nowUpdated: "2026-06" as string | null,
+  nowUpdated: "2026-11" as string | null,
 
   /** The site went live (first commit). The bonsai grows from this date. */
   launchDate: "2026-06-11",
