@@ -164,6 +164,13 @@ export const en: Dict = {
         github: "https://github.com/Jxn01/windows-vm",
         body: "Boots my real dual-boot Windows installation as a VM from Linux, safely: a disk that exposes only Windows' own partitions, a pre-flight that refuses unsafe starts, and a write-up of an INACCESSIBLE_BOOT_DEVICE crash that turned out to be partition numbering.",
       },
+      {
+        catalog: "JXN-010",
+        name: "jxn-kitchen",
+        stack: "Python · FastAPI · Svelte 5 · Go",
+        github: "https://github.com/Jxn01/jxn-kitchen",
+        body: "The touch app on my kitchen wall, for a fully gluten-free kitchen: recipes from a link or a scan, each with a gluten verdict that errs on the safe side; a pantry, a shopping list synced with Home Assistant, timers, spice-blend and sauce engines. It works offline, and a small Go agent turns an old Windows PC into a kiosk that heals itself.",
+      },
     ],
     labTitle: "In the lab",
     lab: [

@@ -165,6 +165,13 @@ export const hu: Dict = {
         github: "https://github.com/Jxn01/windows-vm",
         body: "A valódi, dual bootos Windows-telepítésemet indítja VM-ként Linux alól, biztonságosan: csak a Windows saját partícióit látó lemez, egy veszélyes indítást megtagadó pre-flight, és egy INACCESSIBLE_BOOT_DEVICE összeomlás leírása, ami végül partíciószámozásnak bizonyult.",
       },
+      {
+        catalog: "JXN-010",
+        name: "jxn-kitchen",
+        stack: "Python · FastAPI · Svelte 5 · Go",
+        github: "https://github.com/Jxn01/jxn-kitchen",
+        body: "A konyhám falán futó érintős app egy teljesen gluténmentes konyhához: receptek linkről vagy szkennelt oldalról, mindegyikhez a biztonságos oldalra tévedő gluténvizsgálat; kamra, a Home Assistanttal szinkronizált bevásárlólista, időzítők, fűszerkeverék- és szószmotor. Offline is működik, egy kis Go-agent pedig egy régi windowsos gépből önmagát gyógyító kioszkot csinál.",
+      },
     ],
     labTitle: "A laborban",
     lab: [
