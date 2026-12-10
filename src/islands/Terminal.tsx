@@ -38,6 +38,10 @@ const esc = (s: string): string =>
 /** Live locale — re-read each command so the flip re-localises the terminal. */
 const loc = (): Locale => (document.documentElement.lang === "hu" ? "hu" : "en");
 
+/** ASCII art as one image for screen readers: read by its label, never character by character. */
+const art = (html: string, label: string, tone = ""): string =>
+  `<span class="t-art${tone}" role="img" aria-label="${label}">${html}</span>`;
+
 const CAT = String.raw`   /\_/\   ___
   ( o.o ) (_  \
    |_T_|    )  ) ~ meow.
@@ -209,7 +213,7 @@ export default function Terminal({ onClose, onOverlay }: Props): React.ReactElem
     cat: (args) => {
       const arg = args[0];
       if (!arg) {
-        raw(`<span class="t-art t-gold">${esc(CAT)}</span>`);
+        raw(art(esc(CAT), "ASCII art: a cat", " t-gold"));
         return out(strings(loc()).catMeow);
       }
       const numeric = /^\d{1,2}$/.test(arg) ? arg.padStart(2, "0") : null;
@@ -225,7 +229,7 @@ export default function Terminal({ onClose, onOverlay }: Props): React.ReactElem
       if (isDir(node)) return err(strings(loc()).isDir(arg));
       const text = readFile(node, loc());
       if (text === "") return; // /dev/null and friends
-      if (node.art) return raw(`<span class="t-art t-gold">${esc(text)}</span>`);
+      if (node.art) return raw(art(esc(text), "ASCII art", " t-gold"));
       out(text);
     },
 
@@ -255,7 +259,7 @@ export default function Terminal({ onClose, onOverlay }: Props): React.ReactElem
         .map((t) => `<span class="t-swatch" style="background:var(${t})"></span>`)
         .join("");
       raw(
-        `<span class="t-art t-accent">${esc(JXN_ART)}</span>\n` +
+        art(esc(JXN_ART), "ASCII art: JXN", " t-accent") + "\n" +
           [
             `<span class="t-gold">jxn</span>@<span class="t-gold">${esc(location.host || "jxn-000")}</span>`,
             `<span class="t-dim">──────────────────────────</span>`,
@@ -308,7 +312,7 @@ export default function Terminal({ onClose, onOverlay }: Props): React.ReactElem
           copy[copy.length - 1] = {
             ...copy[copy.length - 1]!,
             kind: "raw",
-            html: `<span class="t-art">${bonsaiToHtml(grid)}</span>`,
+            html: art(bonsaiToHtml(grid), "ASCII art: a bonsai"),
           };
           scrollback = copy;
           return copy;
@@ -343,7 +347,7 @@ export default function Terminal({ onClose, onOverlay }: Props): React.ReactElem
     },
     gloria: () => {
       const g = nodeAt(`${HOME}/off-the-clock/dnd/gloria.cannon`);
-      if (g && g.type === "file") raw(`<span class="t-art t-gold">${esc(readFile(g, loc()))}</span>`);
+      if (g && g.type === "file") raw(art(esc(readFile(g, loc())), "ASCII art: a cannon named Gloria", " t-gold"));
       window.setTimeout(() => out(strings(loc()).boom), 666);
     },
     warframe: () => out(strings(loc()).warframe),

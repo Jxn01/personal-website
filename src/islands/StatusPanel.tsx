@@ -99,7 +99,7 @@ export default function StatusPanel(): React.ReactElement {
       </div>
 
       <div className="st-grove">
-        <pre ref={treeRef} aria-label="an ASCII bonsai, grown from this site's age"></pre>
+        <pre ref={treeRef} role="img" aria-label="an ASCII bonsai, grown from this site's age"></pre>
         <p className="label st-note">
           planted {config.launchDate}. it grows with the site. check back.
         </p>
