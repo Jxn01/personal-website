@@ -178,6 +178,7 @@ export const en: Dict = {
       },
       {
         name: "The Calculator.",
+        href: "https://calc.jxn.hu",
         body: "Everyone's first project is a calculator; mine is meant to be the last. An intentionally over-engineered one, to be continued until it can prove Euler's theorem. No deadline.",
       },
     ],

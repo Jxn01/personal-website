@@ -181,6 +181,7 @@ export const hu: Dict = {
       },
       {
         name: "A Számológép.",
+        href: "https://calc.jxn.hu",
         body: "Mindenki első projektje egy számológép; az enyém az utolsó lesz. Szándékosan túltervezett, és addig folytatom, amíg be nem bizonyítja az Euler-tételt. Határidő nincs.",
       },
     ],

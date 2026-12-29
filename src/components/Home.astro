@@ -205,6 +205,7 @@ const saplingHtml = bonsaiToHtml(sapling.value);
           d.more.lab.map((item) => (
             <div class="lab-item">
               <strong>{item.name}</strong> <span set:html={item.body} />
+              {item.href && <a class="bracket" href={item.href}>{new URL(item.href).host} →</a>}
             </div>
           ))
         }

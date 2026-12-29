@@ -25,6 +25,7 @@ export interface SmallProject {
 export interface LabItem {
   name: string;
   body: string;
+  href?: string; // where it can be tried, if it can
 }
 
 export interface FieldNote {
